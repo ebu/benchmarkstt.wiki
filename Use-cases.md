@@ -8,6 +8,7 @@ Preconditions:
 - Normalisation rules for transcripts
 - WER algorithm per language
 - UI access control (e.g. login page)
+- Good diffing tool (build or source) 
 
 Primary flow: Select language > Submit audio test files to 4 APIs > Normalise results > Calculate WER for each result > Output results by provider.
 
