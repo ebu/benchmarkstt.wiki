@@ -69,4 +69,5 @@ Used in the context of calculating WER.
 - [ `google/diff-match-patch`](https://github.com/google/diff-match-patch/wiki/API)
 - [Line or Word Diffs](https://github.com/google/diff-match-patch/wiki/Line-or-Word-Diffs)
 - [Levenshtein](https://github.com/google/diff-match-patch/wiki/API#diff_levenshteindiffs--int) 
+- [on npm `diff-match-patch`](https://www.npmjs.com/package/diff-match-patch)
 
