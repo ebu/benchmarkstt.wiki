@@ -29,8 +29,9 @@ from one of the [textAV event problem domain](https://trello.com/c/FwwrRTLb) a g
 Tried out a few word level diff libraries - as expected they all give slightly different results.
 - [`pietrop/STT-Services-comparator`](https://github.com/pietrop/STT-Services-comparator/tree/master/compare-text)
 
-## AssemblyAI Benchmarking script
-Asked AssemblyAI how they perform their WER - Dylan said:
+## AssemblyAI Benchmarking script  
+
+Asked Dylan from AssemblyAI how they perform their WER - he said:
 
 > We do a couple of things to compare. When we have the ground truth, we look for the WER using this WER algorithm
 
