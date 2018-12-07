@@ -44,3 +44,14 @@ Asked Dylan from AssemblyAI how they perform their WER - he said:
 ## BBC R&D STT benchmarking
 Blog post about BBC R&D STT benchmarking tool. <-- there is interest in open sourcing scripts and sharing notes.
 - [IRFS Weeknotes #272](https://www.bbc.co.uk/rd/blog/2018-08-irfs-weeknotes-number-272)
+
+
+## `fast-levenshtein`
+> Levenshtein distance is a string metric for measuring the difference between two sequences. 
+[wikipedia](https://en.wikipedia.org/wiki/Levenshtein_distance)
+
+Used in the context of calculating WER.
+
+> An efficient Javascript implementation of the Levenshtein algorithm with locale-specific collator support.
+
+- [fast-levenshtein](https://github.com/hiddentao/fast-levenshtein)
