@@ -55,3 +55,11 @@ Used in the context of calculating WER.
 > An efficient Javascript implementation of the Levenshtein algorithm with locale-specific collator support.
 
 - [fast-levenshtein](https://github.com/hiddentao/fast-levenshtein)
+
+## `difflib`
+> A JavaScript module which provides classes and functions for comparing sequences. It can be used for example, for comparing files, and can produce difference information in various formats, including context and unified diffs. Ported from Python's difflib module.
+- [npm `difflib`](https://www.npmjs.com/package/difflib)
+
+>This module provides classes and functions for comparing sequences. It can be used for example, for comparing files, and can produce difference information in various formats, including HTML and context and unified diffs. For comparing directories and files, see also, the filecmp module.
+- based on [python `difflib`](https://docs.python.org/2/library/difflib.html)
+
