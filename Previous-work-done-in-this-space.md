@@ -1,0 +1,14 @@
+_add to this list_ 
+
+## TextAV 2018 
+from one of the [textAV event problem domain](https://trello.com/c/FwwrRTLb) a group focused on [defining specs for a STT benchmarking tool](https://textav.gitbook.io/textav-event-2018/unconference-projects/stt-benchmarking)
+
+- [github repo `maboa/stt-benchmarking`](https://github.com/maboa/stt-benchmarking)
+- [requirements list](https://github.com/hyperaudio/stt-benchmarking/blob/master/docs/requirements.md) - [github project board](https://github.com/hyperaudio/stt-benchmarking/projects/1)
+- [video of presentation](https://youtu.be/yyLqMnwPAAo)
+
+
+## `Franck-Dernoncourt/ASR_benchmark` - Speech Recognition Benchmark
+> The Speech Recognition Benchmark is a program that assesses and compares the performances of automated speech recognition (ASR) APIs. It runs on Mac OS X, Microsoft Windows and Ubuntu. It currently supports the following ASR APIs: Amazon Lex, Google, Google Cloud, Houndify, IBM Watson, Microsoft (a.k.a. Bing), Speechmatics and Wit.
+
+- [Franck-Dernoncourt/ASR_benchmark](https://github.com/Franck-Dernoncourt/ASR_benchmark)
