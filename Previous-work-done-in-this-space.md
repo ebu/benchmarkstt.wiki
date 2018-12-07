@@ -26,5 +26,5 @@ from one of the [textAV event problem domain](https://trello.com/c/FwwrRTLb) a g
 [this issue in their repository](https://github.com/mozilla/DeepSpeech/issues/1511) would sudgest the system has a WER component/functionality
 
 ## `pietrop/STT-Services-comparator`
-Tried out a few word level diff libraries
+Tried out a few word level diff libraries - as expected they all give slightly different results.
 - [`pietrop/STT-Services-comparator`](https://github.com/pietrop/STT-Services-comparator/tree/master/compare-text)
