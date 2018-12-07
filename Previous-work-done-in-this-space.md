@@ -63,3 +63,10 @@ Used in the context of calculating WER.
 >This module provides classes and functions for comparing sequences. It can be used for example, for comparing files, and can produce difference information in various formats, including HTML and context and unified diffs. For comparing directories and files, see also, the filecmp module.
 - based on [python `difflib`](https://docs.python.org/2/library/difflib.html)
 
+## `google/diff-match-patch`
+> Diff Match Patch is a high-performance library in multiple languages that manipulates plain text.
+
+- [ `google/diff-match-patch`](https://github.com/google/diff-match-patch/wiki/API)
+- [Line or Word Diffs](https://github.com/google/diff-match-patch/wiki/Line-or-Word-Diffs)
+- [Levenshtein](https://github.com/google/diff-match-patch/wiki/API#diff_levenshteindiffs--int) 
+
