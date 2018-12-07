@@ -23,7 +23,7 @@ A **user** views WER for streams. Same as UC1-3, but the audio is sent to the pr
 ## UC5: Get processing speed for files.
 A **user** views the time it has taken the provider to return the transcript for an audio file, expressed as a ratio of duration to processing time.  
 
-## UC5: Get latency for streams.
+## UC6: Get latency for streams.
 A **user** views the average time it has taken the provider to return the correct word (TBC: providers that support configurable latency).
   
 ## UC: Make test data for big 4
