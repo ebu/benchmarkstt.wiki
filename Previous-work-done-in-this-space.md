@@ -40,3 +40,7 @@ Asked Dylan from AssemblyAI how they perform their WER - he said:
 >We also normalize the text by lowercasing everything, removing all punctuation, and converting numbers to written form (eg, "7" -> "seven") because different engines return numbers differently. Some write them out (like us) and some transform them to symbol format.
 
 [WER algorithm](https://en.wikipedia.org/wiki/Word_error_rate) - [Word Error Rate Calculation](https://martin-thoma.com/word-error-rate-calculation/)
+
+## BBC R&D STT benchmarking
+Blog post about BBC R&D STT benchmarking tool. <-- there is interest in open sourcing scripts and sharing notes.
+- [IRFS Weeknotes #272](https://www.bbc.co.uk/rd/blog/2018-08-irfs-weeknotes-number-272)
