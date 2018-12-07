@@ -28,3 +28,14 @@ from one of the [textAV event problem domain](https://trello.com/c/FwwrRTLb) a g
 ## `pietrop/STT-Services-comparator`
 Tried out a few word level diff libraries - as expected they all give slightly different results.
 - [`pietrop/STT-Services-comparator`](https://github.com/pietrop/STT-Services-comparator/tree/master/compare-text)
+
+## AssemblyAI Benchmarking script
+Asked AssemblyAI how they perform their WER - Dylan said:
+
+> We do a couple of things to compare. When we have the ground truth, we look for the WER using this WER algorithm
+
+- [`dylanbfox/wer.py `](https://gist.github.com/dylanbfox/5054c2ca9b3ddd22a95c5cbee1087365)
+
+>We also normalize the text by lowercasing everything, removing all punctuation, and converting numbers to written form (eg, "7" -> "seven") because different engines return numbers differently. Some write them out (like us) and some transform them to symbol format.
+
+[WER algorithm](https://en.wikipedia.org/wiki/Word_error_rate) - [Word Error Rate Calculation](https://martin-thoma.com/word-error-rate-calculation/)
