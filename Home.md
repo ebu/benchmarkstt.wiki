@@ -1,7 +1,3 @@
-# Welcome to the AI benchmarking framework.
-
-This is a collaborative project to create a library for benchmarking AI/ML applications. It evolved out of conversations among broadcasters and providers of Access Services to media organisations, but anyone is welcome to contribute. 
-
 # Why make a framework?
 Speech-to-text has become an important tool for organisations that process large volumes of audio-visual content. As the technology advances, the need to choose the right STT provider is becoming more acute. 
 - Speech to text can get very expensive at scale: media bodies often need to transcribe millions of hours of audio. 
