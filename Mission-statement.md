@@ -48,6 +48,9 @@ In addition to hosting this repo and providing resources through its members, th
 - Centrally manage vendor deployments, access and licensing for the toolkit.
 - Promote the guidelines and undertake related standardisation activities. 
 
+![framework](https://user-images.githubusercontent.com/15798411/50002360-c67c9c80-ff97-11e8-8d78-bfa6acc3b0b4.gif)
+
+
 
 
 
