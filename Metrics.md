@@ -1,5 +1,5 @@
 This is a list of possible metrics for assessing STT providers, in no particular order. Some are applicable to streams or files only. Some are useful when analysing a single asset, others are meaningful only in the context of a large and varied data set. All require further detail.    
-1. Error Error Rate
+1. Word Error Rate
 1. Weighted WER (forthcoming?)
 1. NER (subjective)
 1. Timing  accuracy
