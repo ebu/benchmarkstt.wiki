@@ -1,11 +1,11 @@
 ### ASR
-Automatic speech recognition. The ability of software to detect period of speech in audio. 
+In this context, synonymous with STT. 
 
 ### Diarisation / speaker diarisation
 Combination of speaker segmentation and speaker clustering. The first aims at finding speaker change points in an audio stream. The second aims at grouping together speech segments on the basis of speaker characteristics
 
 ### Diff / Diff tool
-The processes or tool for comparing two text files, presenting the deletions, insertions and replacements. A processing step in determining WER. Diff tools may use different algorithms.
+The processes or tool for comparing two text files, presenting the deletions, insertions and replacements. Diff is a processing step in determining WER. Diff tools may use different algorithms and so produce different results.
 
 ### Ground truth
 In the context of STT, a high-accuracy transcript against which the results of the STT provider are compared. Usually prepared manually. 
