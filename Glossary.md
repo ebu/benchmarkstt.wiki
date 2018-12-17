@@ -23,7 +23,7 @@ A system, service or tool that provides speech-to-text capability.
 A machine learning term. Here, a synonym for 'ground truth'.
 
 ### Results
-In the context of STT, the transcript returned by the provider for an audio file.
+The final outcome of the toolkit: the results of the analysis of the automatically generated transcripts. Presented as a matrix of metrics per provider.   
 
 ### Speaker recognition
 Recognising a real world speaker from their voice. 
