@@ -71,3 +71,7 @@ Used in the context of calculating WER.
 - [Levenshtein](https://github.com/google/diff-match-patch/wiki/API#diff_levenshteindiffs--int) 
 - [on npm `diff-match-patch`](https://www.npmjs.com/package/diff-match-patch)
 
+## [`NIST scoring system`](http://www1.icsi.berkeley.edu/Speech/docs/sctk-1.2/sctk.htm)
+- `sclite`: alignment engine used to "align" errorful hypothesized texts, such as output from an ASR system, to the correct reference texts. After alignment, sclite generates a veriety of summary as well as detailed scoring reports. Bundled with the CMU-Cambridge Statistical Language Modeling Toolkit v2. The toolkit is used to compute word-weights based on an N-gram language model. 
+- `sc_stats`: compares system performance between more than one system. Inter-System comparisons are made by running tests paired-comparison statistical significance tests.
+- `Rover`: combines ASR system outputs into a composite Word Transition network which is then searched an scored to retrieve the best scoring word sequence.
