@@ -75,3 +75,10 @@ Used in the context of calculating WER.
 - `sclite`: alignment engine used to "align" errorful hypothesized texts, such as output from an ASR system, to the correct reference texts. After alignment, sclite generates a veriety of summary as well as detailed scoring reports. Bundled with the CMU-Cambridge Statistical Language Modeling Toolkit v2. The toolkit is used to compute word-weights based on an N-gram language model. 
 - `sc_stats`: compares system performance between more than one system. Inter-System comparisons are made by running tests paired-comparison statistical significance tests.
 - `Rover`: combines ASR system outputs into a composite Word Transition network which is then searched an scored to retrieve the best scoring word sequence.
+
+
+## [MGB Challenge](http://www.mgb-challenge.org)
+
+>The Multi-Genre Broadcast (MGB) Challenge is an evaluation of speech recognition, speaker diarization, dialect detection and lightly supervised alignment using TV recordings in English and Arabic.
+
+
