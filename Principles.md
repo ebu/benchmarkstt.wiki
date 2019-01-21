@@ -1,4 +1,4 @@
-1. **Relative over absolute**. It's more useful to compare providers against each other than to create an absolute score. 
+1. **Relative over absolute**. It's more useful to compare providers against each other consistently than to create a universal benchmark. 
 1. **Specific over generic**. It's better to benchmark for your own use-case than attempt to capture all scenarios in a single test set.
 1. **Usability over completeness**. Benchmarking frequently and quickly is more important than spending time creating the perfect rules and data sets.
 1. **Portability**. The toolkit should be easy to use on a variety of platforms.   
