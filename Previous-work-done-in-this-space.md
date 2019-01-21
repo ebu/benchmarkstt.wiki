@@ -1,4 +1,4 @@
-_add to this list_ 
+Normalisation rules challenge: https://www.kaggle.com/headsortails/watch-your-language-update-feature-engineering/report
 
 ## TextAV 2018 
 from one of the [textAV event problem domain](https://trello.com/c/FwwrRTLb) a group focused on [defining specs for a STT benchmarking tool](https://textav.gitbook.io/textav-event-2018/unconference-projects/stt-benchmarking)
