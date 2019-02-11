@@ -81,4 +81,7 @@ Used in the context of calculating WER.
 
 >The Multi-Genre Broadcast (MGB) Challenge is an evaluation of speech recognition, speaker diarization, dialect detection and lightly supervised alignment using TV recordings in English and Arabic.
 
-
+## `@bbc/react-transcript-editor`
+A React component to make correcting automated transcriptions of audio and video easier and faster. By BBC News Labs.
+- [Github repository](https://github.com/bbc/react-transcript-editor)
+- [demo](https://bbc.github.io/react-transcript-editor/) _click load demo_
