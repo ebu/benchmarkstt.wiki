@@ -85,3 +85,6 @@ Used in the context of calculating WER.
 A React component to make correcting automated transcriptions of audio and video easier and faster. By BBC News Labs.
 - [Github repository](https://github.com/bbc/react-transcript-editor)
 - [demo](https://bbc.github.io/react-transcript-editor/) _click load demo_
+
+## Text normalization competition
+https://www.kaggle.com/headsortails/watch-your-language-update-feature-engineering/report
