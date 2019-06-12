@@ -13,7 +13,7 @@ This framework aims to address these difficulties and to make benchmarking easie
 
 Conceptually, the framework is composed of three parts: an open source toolkit (this repo), a set of guidelines and algorithms that contribute to the development of the toolkit and organisational support and hosting. See below for details of each. 
 
-![framework](https://github.com/ebu/ai-benchmarking-stt/blob/master/docs/img/stt-bench-3-part-framework.png?refresh=823746)
+![framework](https://github.com/ebu/benchmarkstt/blob/master/docs/img/stt-bench-3-part-framework.png?refresh=823746)
  
 ### Part 1: Toolkit
 At the heart of the framework is this repo: a modular library for benchmarking STT vendors. The toolkit performs these tasks:
