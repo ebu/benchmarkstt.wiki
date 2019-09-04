@@ -7,7 +7,7 @@ This is a working document to discuss the implementation of this metric. The aut
 
 The aim of this metric is to complement the standard WER. WER is a blunt metric, in that it does not take into account the relative importance of the words. People and place names are important in many scenarios, and this metric will provide an indication of how well an engine recognises them. 
 
-This metric measures the ability of an ASR engine to correctly transcribe already-known named entities. It does not evaluate the identification of named entities as such or their semantic tagging, which is a separate task and is not in scope. We start with an assumption a list of named entities already exists. It can be provided manually, by a NER ML engine, or any external source such as a database.
+This metric measures the ability of an ASR engine to correctly transcribe already-known named entities. It does not evaluate the identification of named entities as such or their semantic tagging, which is a separate task and is not in scope. We start with an assumption that a list of named entities already exists. It can be provided manually by the user, by an NER ML engine, or any external source such as a database.
 
 # Inputs
 
