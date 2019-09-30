@@ -1,1 +1,0 @@
-This page holds information about the minimal requirements for connecting to various STT vendors. This information will be the basis for guidelines for contributing other connectors. 
